@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>(function(){var t;try{t=localStorage.getItem('pf-theme')}catch(e){}document.documentElement.setAttribute('data-theme',t==='light'?'light':'dark')})();</script>
+    <style>html{background:#170F15;color-scheme:dark}html[data-theme="light"]{background:#FFF4F7;color-scheme:light}</style>
+    <meta name="color-scheme" content="dark light" />
+    <title>Skills - Interactive Competency Showcase | Shabitha Portfolio</title>
+    <meta name="description" content="Explore Shabitha's technical and creative competencies through interactive skill visualization - Programming, Web Development, Design Tools, and Soft Skills with real project applications." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27%23A83D68%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-family=%27Arial,sans-serif%27 font-size=%2734%27 font-weight=%27700%27 fill=%27%23FFFFFF%27 text-anchor=%27middle%27%3ES%3C/text%3E%3C/svg%3E" />
+    <meta name="theme-color" content="#170F15" />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preload" href="../fonts/space-grotesk-latin-var.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../fonts/manrope-latin-var.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../css/portfolio.css" />
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/skills.css" />
+</head>
+<body data-pf-page="skills" class="bg-gradient-to-br from-background via-surface to-primary-light min-h-screen overflow-x-hidden">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <!-- Floating Butterflies Background Animation -->
+    <div class="fixed inset-0 pointer-events-none z-0" aria-hidden="true">
+        <div class="butterfly-float absolute top-20 left-10 w-8 h-8 opacity-60">
+            <svg viewBox="0 0 24 24" fill="currentColor" class="text-accent">
+                <path d="M12 2C10.9 2 10 2.9 10 4C10 5.1 10.9 6 12 6C13.1 6 14 5.1 14 4C14 2.9 13.1 2 12 2ZM21 9C19.9 9 19 9.9 19 11C19 12.1 19.9 13 21 13C22.1 13 23 12.1 23 11C23 9.9 22.1 9 21 9ZM3 9C1.9 9 1 9.9 1 11C1 12.1 1.9 13 3 13C4.1 13 5 12.1 5 11C5 9.9 4.1 9 3 9ZM12 7.5C9.5 7.5 7.5 9.5 7.5 12C7.5 14.5 9.5 16.5 12 16.5C14.5 16.5 16.5 14.5 16.5 12C16.5 9.5 14.5 7.5 12 7.5Z"/>
+            </svg>
+        </div>
+        <div class="butterfly-float absolute top-40 right-20 w-6 h-6 opacity-40" style="animation-delay: -0.5s;">
+            <svg viewBox="0 0 24 24" fill="currentColor" class="text-primary">
+                <path d="M12 2C10.9 2 10 2.9 10 4C10 5.1 10.9 6 12 6C13.1 6 14 5.1 14 4C14 2.9 13.1 2 12 2ZM21 9C19.9 9 19 9.9 19 11C19 12.1 19.9 13 21 13C22.1 13 23 12.1 23 11C23 9.9 22.1 9 21 9ZM3 9C1.9 9 1 9.9 1 11C1 12.1 1.9 13 3 13C4.1 13 5 12.1 5 11C5 9.9 4.1 9 3 9ZM12 7.5C9.5 7.5 7.5 9.5 7.5 12C7.5 14.5 9.5 16.5 12 16.5C14.5 16.5 16.5 14.5 16.5 12C16.5 9.5 14.5 7.5 12 7.5Z"/>
+            </svg>
+        </div>
+        <div class="butterfly-float absolute top-60 left-1/3 w-7 h-7 opacity-50" style="animation-delay: -1s;">
+            <svg viewBox="0 0 24 24" fill="currentColor" class="text-secondary">
+                <path d="M12 2C10.9 2 10 2.9 10 4C10 5.1 10.9 6 12 6C13.1 6 14 5.1 14 4C14 2.9 13.1 2 12 2ZM21 9C19.9 9 19 9.9 19 11C19 12.1 19.9 13 21 13C22.1 13 23 12.1 23 11C23 9.9 22.1 9 21 9ZM3 9C1.9 9 1 9.9 1 11C1 12.1 1.9 13 3 13C4.1 13 5 12.1 5 11C5 9.9 4.1 9 3 9ZM12 7.5C9.5 7.5 7.5 9.5 7.5 12C7.5 14.5 9.5 16.5 12 16.5C14.5 16.5 16.5 14.5 16.5 12C16.5 9.5 14.5 7.5 12 7.5Z"/>
+            </svg>
+        </div>
+        <div class="butterfly-float absolute bottom-40 right-10 w-5 h-5 opacity-30" style="animation-delay: -1.5s;">
+            <svg viewBox="0 0 24 24" fill="currentColor" class="text-accent">
+                <path d="M12 2C10.9 2 10 2.9 10 4C10 5.1 10.9 6 12 6C13.1 6 14 5.1 14 4C14 2.9 13.1 2 12 2ZM21 9C19.9 9 19 9.9 19 11C19 12.1 19.9 13 21 13C22.1 13 23 12.1 23 11C23 9.9 22.1 9 21 9ZM3 9C1.9 9 1 9.9 1 11C1 12.1 1.9 13 3 13C4.1 13 5 12.1 5 11C5 9.9 4.1 9 3 9ZM12 7.5C9.5 7.5 7.5 9.5 7.5 12C7.5 14.5 9.5 16.5 12 16.5C14.5 16.5 16.5 14.5 16.5 12C16.5 9.5 14.5 7.5 12 7.5Z"/>
+            </svg>
+        </div>
+    </div>
+
+    <!-- Navigation Header (Stage 1 · shared) -->
+    <nav class="pf-nav" aria-label="Main">
+        <div class="pf-nav__inner">
+            <a href="homepage_animated_portfolio_hub.html" class="pf-brand" aria-label="Shabitha — home">
+                <span class="pf-brand__mark" aria-hidden="true">S</span>
+                <span><span class="pf-brand__name">Shabitha</span><span class="pf-brand__role">UI/UX Designer</span></span>
+            </a>
+            <div class="pf-links"><a href="homepage_animated_portfolio_hub.html" class="pf-link">Home</a><a href="about_personal_journey_story.html" class="pf-link">About</a><a href="skills_interactive_competency_showcase.html" class="pf-link" aria-current="page">Skills</a><a href="projects_portfolio_gallery_case_studies.html" class="pf-link">Projects</a><a href="contact_connection_portal.html" class="pf-link">Contact</a></div>
+            <div class="pf-nav__theme" data-pf-ignore>
+                <button class="pf-lamp" type="button" data-pf-theme-toggle aria-pressed="false" aria-label="Switch to light mode" title="Switch to light mode">
+                    <svg viewBox="3 0 34 34" aria-hidden="true" focusable="false">
+                        <defs><linearGradient id="pf-lamp-beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB3D1" stop-opacity=".95"/><stop offset="1" stop-color="#FFB3D1" stop-opacity="0"/></linearGradient></defs>
+                        <g class="pf-lamp__swing">
+                            <path class="pf-lamp__beam" d="M13.5 21 L5 39 H35 L26.5 21 Z"/>
+                            <line class="pf-lamp__cord" x1="20" y1="1" x2="20" y2="9"/>
+                            <path class="pf-lamp__shade" d="M12.5 20.5 L15.5 10 H24.5 L27.5 20.5 Z"/>
+                            <circle class="pf-lamp__bulb" cx="20" cy="22.6" r="3"/>
+                            <g class="pf-lamp__rays"><line x1="9" y1="24" x2="6.5" y2="25.5"/><line x1="31" y1="24" x2="33.5" y2="25.5"/><line x1="20" y1="28.5" x2="20" y2="31"/></g>
+                        </g>
+                    </svg>
+                </button>
+            </div>
+            <div class="pf-actions">
+                <a href="../assets/Shabitha_Sureshkumar_Resume.pdf" class="pf-btn pf-btn--ghost" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0l-4-4m4 4l4-4M5 19h14"/></svg>Resume</a>
+                <a href="contact_connection_portal.html" class="pf-btn pf-btn--primary">Let's Connect</a>
+            </div>
+            <button class="pf-menu-btn" id="mobile-menu-btn" type="button" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            </button>
+        </div>
+        <div class="pf-mobile hidden" id="mobile-menu">
+            <a href="homepage_animated_portfolio_hub.html">Home</a><a href="about_personal_journey_story.html">About</a><a href="skills_interactive_competency_showcase.html" aria-current="page">Skills</a><a href="projects_portfolio_gallery_case_studies.html">Projects</a><a href="contact_connection_portal.html">Contact</a>
+            <div class="pf-mobile__ctas">
+                <a href="../assets/Shabitha_Sureshkumar_Resume.pdf" class="pf-btn pf-btn--ghost" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0l-4-4m4 4l4-4M5 19h14"/></svg>Resume</a>
+                <a href="contact_connection_portal.html" class="pf-btn pf-btn--primary">Let's Connect</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section (Stage 4) -->
+    <section id="main" class="pf-tg-hero" aria-labelledby="skills-title" data-tg-hero>
+        <div class="pf-tg-hero__scene">
+            <svg class="pf-tg-edges" aria-hidden="true" data-pf-ignore></svg>
+            <div class="pf-tg-nodes" aria-hidden="true" data-pf-ignore></div>
+            <div class="pf-tg-hero__copy">
+                <p class="pf-kicker pf-tg-kicker">Skills &amp; tools</p>
+                <h1 id="skills-title" class="pf-tg-h1">My <span class="pf-gradient-name">Skills</span><svg class="pf-tg-scribble" aria-hidden="true" data-pf-ignore viewBox="0 0 260 120" fill="none"><path d="M18 70c20-48 92-62 150-50 58 12 90 44 64 70-30 30-130 30-180 6C10 80 40 30 110 22c60-7 130 10 128 44-2 30-70 46-130 40" /></svg> Arsenal</h1>
+                <p class="pf-phero__lead pf-tg-lead">Where creativity meets code: a UI/UX design practice, backed by hands-on frontend, backend and machine learning work. Every skill below is one I have used in my internships or projects.</p>
+            </div>
+            <span class="pf-tg-tip" aria-hidden="true" data-pf-ignore></span>
+        </div>
+    </section>
+
+    <!-- Core toolkit (sticky circuit board) + category list (TWG two-column layout) -->
+    <div class="pf-tg-hub">
+        <div class="pf-tg-hub__left">
+    <section class="pf-section pf-section--tight" aria-labelledby="core-title">
+        <div class="pf-wrap">
+            <div class="pf-core pf-tg-core" data-tg-core>
+                <div class="pf-core__head">
+                    <h2 id="core-title">Core toolkit</h2>
+                    <p>The skills and tools I use most.</p>
+                </div>
+                <div class="pf-tg-board">
+                <svg class="pf-tg-wires" aria-hidden="true" data-pf-ignore></svg>
+                <div class="pf-tg-hubnode" aria-hidden="true" data-pf-ignore><span class="pf-tg-hubnode__mark">S</span><span class="pf-tg-hubnode__ring"></span></div>
+                <ul class="pf-core__grid">
+                    <li class="pf-core__tile" data-tg-tile="UI/UX Design"><i class="pf-tg-logo pf-tg-logo--svg" aria-hidden="true" data-pf-ignore><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H4zM9 20h6M12 16v4"/><path d="M8 9h5M8 12h8"/></svg></i><span class="pf-core__mark" aria-hidden="true">Ux</span><span class="pf-core__name">UI/UX Design</span><span class="pf-core__cat">Practice</span></li>
+                    <li class="pf-core__tile" data-tg-tile="Figma"><i class="pf-tg-logo" style="--logo:url(../images/tools/color/figma.svg)" aria-hidden="true" data-pf-ignore></i><span class="pf-core__mark" aria-hidden="true">Fi</span><span class="pf-core__name">Figma</span><span class="pf-core__cat">Design tool</span></li>
+                    <li class="pf-core__tile" data-tg-tile="Adobe Photoshop"><i class="pf-tg-logo" style="--logo:url(../images/tools/color/photoshop.svg)" aria-hidden="true" data-pf-ignore></i><span class="pf-core__mark" aria-hidden="true">Ps</span><span class="pf-core__name">Adobe Photoshop</span><span class="pf-core__cat">Design tool</span></li>
+                    <li class="pf-core__tile" data-tg-tile="Adobe Illustrator"><i class="pf-tg-logo" style="--logo:url(../images/tools/color/illustrator.svg)" aria-hidden="true" data-pf-ignore></i><span class="pf-core__mark" aria-hidden="true">Ai</span><span class="pf-core__name">Adobe Illustrator</span><span class="pf-core__cat">Design tool</span></li>
+                    <li class="pf-core__tile" data-tg-tile="Adobe XD"><i class="pf-tg-logo" style="--logo:url(../images/tools/color/adobe-xd.svg)" aria-hidden="true" data-pf-ignore></i><span class="pf-core__mark" aria-hidden="true">Xd</span><span class="pf-core__name">Adobe XD</span><span class="pf-core__cat">Design tool</span></li>
+                    <li class="pf-core__tile" data-tg-tile="Canva"><i class="pf-tg-logo" style="--logo:url(../images/tools/color/canva.svg)" aria-hidden="true" data-pf-ignore></i><span class="pf-core__mark" aria-hidden="true">Ca</span><span class="pf-core__name">Canva</span><span class="pf-core__cat">Design tool</span></li>
+                    <li class="pf-core__tile" data-tg-tile="React.js"><i class="pf-tg-logo" style="--logo:url(../images/tools/color/react.svg)" aria-hidden="true" data-pf-ignore></i><span class="pf-core__mark" aria-hidden="true">Re</span><span class="pf-core__name">React.js</span><span class="pf-core__cat">Frontend</span></li>
+                    <li class="pf-core__tile" data-tg-tile="JavaScript"><i class="pf-tg-logo" style="--logo:url(../images/tools/color/javascript.svg)" aria-hidden="true" data-pf-ignore></i><span class="pf-core__mark" aria-hidden="true">JS</span><span class="pf-core__name">JavaScript</span><span class="pf-core__cat">Frontend</span></li>
+                    <li class="pf-core__tile" data-tg-tile="HTML"><i class="pf-tg-logo" style="--logo:url(../images/tools/color/html5.svg)" aria-hidden="true" data-pf-ignore></i><span class="pf-core__mark" aria-hidden="true">Ht</span><span class="pf-core__name">HTML</span><span class="pf-core__cat">Frontend</span></li>
+                    <li class="pf-core__tile" data-tg-tile="CSS"><i class="pf-tg-logo" style="--logo:url(../images/tools/color/css3.svg)" aria-hidden="true" data-pf-ignore></i><span class="pf-core__mark" aria-hidden="true">Cs</span><span class="pf-core__name">CSS</span><span class="pf-core__cat">Frontend</span></li>
+                    <li class="pf-core__tile" data-tg-tile="Python"><i class="pf-tg-logo" style="--logo:url(../images/tools/color/python.svg)" aria-hidden="true" data-pf-ignore></i><span class="pf-core__mark" aria-hidden="true">Py</span><span class="pf-core__name">Python</span><span class="pf-core__cat">AI / ML</span></li>
+                    <li class="pf-core__tile" data-tg-tile="Java"><i class="pf-tg-logo" style="--logo:url(../images/tools/color/java.svg)" aria-hidden="true" data-pf-ignore></i><span class="pf-core__mark" aria-hidden="true">Jv</span><span class="pf-core__name">Java</span><span class="pf-core__cat">Backend</span></li>
+                    <li class="pf-core__tile" data-tg-tile="Spring Boot"><i class="pf-tg-logo" style="--logo:url(../images/tools/color/springboot.svg)" aria-hidden="true" data-pf-ignore></i><span class="pf-core__mark" aria-hidden="true">Sb</span><span class="pf-core__name">Spring Boot</span><span class="pf-core__cat">Backend</span></li>
+                    <li class="pf-core__tile" data-tg-tile="MySQL"><i class="pf-tg-logo" style="--logo:url(../images/tools/color/mysql.svg)" aria-hidden="true" data-pf-ignore></i><span class="pf-core__mark" aria-hidden="true">Sq</span><span class="pf-core__name">MySQL</span><span class="pf-core__cat">Database</span></li>
+                    <li class="pf-core__tile" data-tg-tile="GitHub"><i class="pf-tg-logo" style="--logo:url(../images/tools/color/github.svg)" aria-hidden="true" data-pf-ignore></i><span class="pf-core__mark" aria-hidden="true">Gh</span><span class="pf-core__name">GitHub</span><span class="pf-core__cat">Collaboration</span></li>
+                </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+        </div>
+        <div class="pf-tg-hub__right">
+    <!-- Skill category navigation (same .skill-category-btn / data-category mechanism as before) -->
+    <section class="pf-filters-wrap" aria-label="Skill categories">
+        <div class="pf-wrap">
+            <div class="pf-filters" role="group" aria-label="Show skills by category">
+                <button class="skill-category-btn active" data-category="all" aria-pressed="true">All skills</button>
+                <button class="skill-category-btn" data-category="uiux" aria-pressed="false">UI/UX Design</button>
+                <button class="skill-category-btn" data-category="tools" aria-pressed="false">Design Tools</button>
+                <button class="skill-category-btn" data-category="frontend" aria-pressed="false">Frontend</button>
+                <button class="skill-category-btn" data-category="backend" aria-pressed="false">Backend &amp; Database</button>
+                <button class="skill-category-btn" data-category="aiml" aria-pressed="false">AI / ML</button>
+                <button class="skill-category-btn" data-category="collab" aria-pressed="false">Collaboration</button>
+                <button class="skill-category-btn" data-category="pro" aria-pressed="false">Professional</button>
+            </div>
+        </div>
+    </section>
+    <!-- Skill categories -->
+    <section class="pf-section pf-section--tight" aria-labelledby="cats-title">
+        <div class="pf-wrap">
+            <h2 id="cats-title" class="pf-group-title">Skills by category</h2>
+            <p class="pf-skills-note"><span class="pf-skills-note__dot" aria-hidden="true"></span>Highlighted skills are part of my core toolkit.</p>
+            <div class="pf-sgrid">
+                <article class="pf-scard skill-section pf-tg-item" id="uiux" aria-labelledby="uiux-title">
+                    <header class="pf-scard__head">
+                        <span class="pf-scard__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v11H4zM9 20h6M12 16v4"/><path stroke-linecap="round" stroke-linejoin="round" d="M8 9h4M8 12h8"/></svg></span>
+                        <div><h3 id="uiux-title">UI/UX Design</h3><p>How I approach product design, from research to a tested, responsive interface.</p></div>
+                    </header>
+                    <ul class="pf-scard__chips" aria-label="UI/UX Design skills"><li class="">User research</li><li class="">User flows</li><li class="">Wireframing</li><li class="">Mockups</li><li class="">Prototyping</li><li class="">UI design</li><li class="">Interaction design</li><li class="">Design systems</li><li class="">Responsive design</li><li class="">Accessibility &amp; usability</li></ul>
+                    <p class="pf-scard__evid"><span>Applied in</span>Mednevo, Zuntra Digital, BICS Global, FINDORA</p>
+                </article>
+                <article class="pf-scard skill-section pf-tg-item" id="tools" aria-labelledby="tools-title">
+                    <header class="pf-scard__head">
+                        <span class="pf-scard__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2 8 12.7 4 8.8 9.5 8z"/></svg></span>
+                        <div><h3 id="tools-title">Design Tools</h3><p>The tools I design, prototype and prepare visuals in.</p></div>
+                    </header>
+                    <ul class="pf-scard__chips" aria-label="Design Tools skills"><li class="is-core">Figma</li><li class="is-core">Adobe Photoshop</li><li class="is-core">Adobe Illustrator</li><li class="is-core">Adobe XD</li><li class="is-core">Canva</li><li class="">Sketch</li></ul>
+                    <p class="pf-scard__evid"><span>Applied in</span>Mednevo, BICS Global, FINDORA, Behance projects, graphic &amp; web design projects</p>
+                </article>
+                <article class="pf-scard skill-section pf-tg-item" id="frontend" aria-labelledby="frontend-title">
+                    <header class="pf-scard__head">
+                        <span class="pf-scard__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M9 18l-6-6 6-6M15 6l6 6-6 6"/></svg></span>
+                        <div><h3 id="frontend-title">Frontend Development</h3><p>Building the interfaces I design, with responsive layouts and interactivity.</p></div>
+                    </header>
+                    <ul class="pf-scard__chips" aria-label="Frontend Development skills"><li class="is-core">HTML</li><li class="is-core">CSS</li><li class="is-core">JavaScript</li><li class="is-core">React.js</li></ul>
+                    <p class="pf-scard__evid"><span>Applied in</span>Mednevo (MERN Stack Developer), portfolio website</p>
+                </article>
+                <article class="pf-scard skill-section pf-tg-item" id="backend" aria-labelledby="backend-title">
+                    <header class="pf-scard__head">
+                        <span class="pf-scard__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="6" rx="7" ry="3"/><path stroke-linecap="round" stroke-linejoin="round" d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg></span>
+                        <div><h3 id="backend-title">Backend &amp; Database</h3><p>Server-side languages, frameworks and data storage.</p></div>
+                    </header>
+                    <ul class="pf-scard__chips" aria-label="Backend &amp; Database skills"><li class="is-core">Java</li><li class="is-core">Spring Boot</li><li class="is-core">MySQL</li><li class="">Django REST Framework</li></ul>
+                    <p class="pf-scard__evid"><span>Applied in</span>Core skills on my resume; Django REST Framework at Mednevo</p>
+                </article>
+                <article class="pf-scard skill-section pf-tg-item" id="aiml" aria-labelledby="aiml-title">
+                    <header class="pf-scard__head">
+                        <span class="pf-scard__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path stroke-linecap="round" d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg></span>
+                        <div><h3 id="aiml-title">AI / ML &amp; Data</h3><p>Machine learning models, data preparation and simple model interfaces.</p></div>
+                    </header>
+                    <ul class="pf-scard__chips" aria-label="AI / ML &amp; Data skills"><li class="is-core">Python</li><li class="">TensorFlow / Keras</li><li class="">Scikit-learn</li><li class="">OpenCV</li><li class="">Librosa</li><li class="">Pandas</li><li class="">NumPy</li><li class="">Streamlit</li></ul>
+                    <p class="pf-scard__evid"><span>Applied in</span>VCODEX, Multimodal Deepfake Detection System, Pivot Path</p>
+                </article>
+                <article class="pf-scard skill-section pf-tg-item" id="collab" aria-labelledby="collab-title">
+                    <header class="pf-scard__head">
+                        <span class="pf-scard__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path stroke-linecap="round" d="M6 8.5v2a3 3 0 003 3h6a3 3 0 003-3v-2M12 13.5v2"/></svg></span>
+                        <div><h3 id="collab-title">Collaboration &amp; Workflow</h3><p>How I version, track and deliver work with a team.</p></div>
+                    </header>
+                    <ul class="pf-scard__chips" aria-label="Collaboration &amp; Workflow skills"><li class="is-core">GitHub</li><li class="">Jira</li><li class="">Agile methodology</li></ul>
+                    <p class="pf-scard__evid"><span>Applied in</span>Core skills on my resume</p>
+                </article>
+                <article class="pf-scard skill-section pf-tg-item" id="pro" aria-labelledby="pro-title">
+                    <header class="pf-scard__head">
+                        <span class="pf-scard__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M16 11a4 4 0 10-8 0M4 20a8 8 0 0116 0"/><circle cx="12" cy="7" r="0.5"/></svg></span>
+                        <div><h3 id="pro-title">Professional Skills</h3><p>The way I work with people and projects.</p></div>
+                    </header>
+                    <ul class="pf-scard__chips" aria-label="Professional Skills skills"><li class="">Team leadership</li><li class="">Problem solving</li><li class="">Project management</li><li class="">Communication</li></ul>
+                    <p class="pf-scard__evid"><span>Applied in</span>Core skills on my resume</p>
+                </article>
+            </div>
+        </div>
+    </section>
+        </div>
+    </div>
+
+    <!-- Tool carousel (decorative) -->
+    <div class="pf-tg-ring" aria-hidden="true" data-pf-ignore><div class="pf-tg-ring__spin"><i style="--i:0"><img src="../images/tools/color/figma.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><b>Figma</b></i><i style="--i:1"><img src="../images/tools/color/photoshop.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><b>Adobe Photoshop</b></i><i style="--i:2"><img src="../images/tools/color/illustrator.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><b>Adobe Illustrator</b></i><i style="--i:3"><img src="../images/tools/color/adobe-xd.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><b>Adobe XD</b></i><i style="--i:4"><img src="../images/tools/color/canva.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><b>Canva</b></i><i style="--i:5"><img src="../images/tools/color/sketch.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><b>Sketch</b></i><i style="--i:6"><img src="../images/tools/color/html5.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><b>HTML5</b></i><i style="--i:7"><img src="../images/tools/color/css3.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><b>CSS3</b></i><i style="--i:8"><img src="../images/tools/color/javascript.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><b>JavaScript</b></i><i style="--i:9"><img src="../images/tools/color/react.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><b>React.js</b></i><i style="--i:10"><img src="../images/tools/color/python.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><b>Python</b></i><i style="--i:11"><img src="../images/tools/color/tensorflow.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><b>TensorFlow</b></i><i style="--i:12"><img src="../images/tools/color/keras.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><b>Keras</b></i><i style="--i:13" class="is-wide"><img src="../images/tools/color/scikitlearn.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><b>Scikit-learn</b></i><i style="--i:14"><img src="../images/tools/color/opencv.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><b>OpenCV</b></i><i style="--i:15"><img src="../images/tools/color/librosa-waveform.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><b>Librosa</b></i><i style="--i:16"><img src="../images/tools/color/pandas.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><b>Pandas</b></i><i style="--i:17"><img src="../images/tools/color/numpy.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><b>NumPy</b></i><i style="--i:18"><img src="../images/tools/color/streamlit.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><b>Streamlit</b></i><i style="--i:19"><img src="../images/tools/color/java.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><b>Java</b></i><i style="--i:20"><img src="../images/tools/color/springboot.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><b>Spring Boot</b></i><i style="--i:21"><img src="../images/tools/color/mysql.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><b>MySQL</b></i><i style="--i:22" class="is-wide"><img src="../images/tools/color/djangorest.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><b>Django REST Framework</b></i><i style="--i:23"><img src="../images/tools/color/github.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><b>GitHub</b></i><i style="--i:24"><img src="../images/tools/color/jira.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><b>Jira</b></i></div></div>
+
+    <!-- Counters + "where it was applied" graph (Teamwork Graph) -->
+    <section class="pf-tg-more" aria-labelledby="tg-more-title">
+        <h2 id="tg-more-title" class="pf-group-title">Where these skills show up</h2>
+        <figure class="pf-char pf-char--laptop"><img src="../images/character/laptop.webp" alt="Illustrated Shabitha working on a laptop" width="563" height="487" loading="lazy" decoding="async"></figure>
+        <dl class="pf-tg-stats" data-tg-stats>
+            <div><dt>Core tools</dt><dd>15</dd></div>
+            <div><dt>Skill categories</dt><dd>7</dd></div>
+            <div><dt>Internships</dt><dd>4</dd></div>
+            <div><dt>Projects on Behance</dt><dd>10</dd></div>
+        </dl>
+        <div class="pf-tg-ask" data-tg-ask hidden>
+            <div class="pf-tg-ask__tabs" role="group" aria-label="Choose a skill category"></div>
+            <div class="pf-tg-ask__map" aria-live="polite"><svg aria-hidden="true"></svg><p class="pf-tg-ask__hub"></p><ul></ul></div>
+        </div>
+    </section>
+
+    <!-- Skills Summary & CTA -->
+    <section class="pf-tg-cta relative z-10 py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto text-center scroll-reveal">
+            <div class="card bg-gradient-to-br from-primary-light/20 to-accent/20 border border-primary/20">
+                <div class="space-y-6">
+                    <figure class="pf-char pf-char--card"><img src="../images/character/tablet.webp" alt="Illustrated Shabitha holding a tablet" width="346" height="532" loading="lazy" decoding="async"></figure>
+                    <h2 class="font-poppins font-semibold text-3xl sm:text-4xl text-text-primary">
+                        Bridging Design & Development
+                    </h2>
+                    <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                        My unique position as someone who bridges technical implementation with design thinking allows me to create solutions that are both beautiful and functional. Each skill reinforces the others, creating a holistic approach to digital experiences.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                        <a href="projects_portfolio_gallery_case_studies.html" class="btn-primary inline-flex items-center space-x-2 butterfly-hover">
+                            <span>See Skills in Action</span>
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                            </svg>
+                        </a>
+                        <a href="contact_connection_portal.html" class="btn-secondary inline-flex items-center space-x-2 butterfly-hover">
+                            <span>Let's Collaborate</span>
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="pf-footer pf-footer--no-cta">
+        <div class="pf-footer__inner">
+            <div class="pf-footer__cta">
+                <div>
+                    <h2>Ready to Transform Your Ideas?</h2>
+                    <p>Let's start a conversation.</p>
+                </div>
+                <a href="contact_connection_portal.html" class="pf-btn pf-btn--primary">Let's Connect <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6"/></svg></a>
+            </div>
+            <div class="pf-footer__grid">
+                <div>
+                    <a href="homepage_animated_portfolio_hub.html" class="pf-brand" aria-label="Shabitha — home">
+                        <span class="pf-brand__mark" aria-hidden="true">S</span>
+                        <span class="pf-brand__name">Shabitha</span>
+                    </a>
+                    <p style="margin-top:1rem;max-width:26rem">Transforming ideas into beautiful, functional digital experiences through the perfect blend of creativity and code.</p>
+                </div>
+                <div>
+                    <h3>Quick Links</h3>
+                    <div class="pf-footer__links"><a href="homepage_animated_portfolio_hub.html">Home</a><a href="about_personal_journey_story.html">About Me</a><a href="skills_interactive_competency_showcase.html">Skills</a><a href="projects_portfolio_gallery_case_studies.html">Projects</a><a href="contact_connection_portal.html">Contact</a></div>
+                </div>
+                <div>
+                    <h3>Let's Connect</h3>
+                    <div class="pf-socials">
+                        <a href="https://www.linkedin.com/in/shabitha-suresh-kumar-b65458288/" class="pf-social" aria-label="LinkedIn" target="_blank" rel="noopener"><svg fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+                        <a href="https://github.com/Shabithasureshkumar?tab=repositories" class="pf-social" aria-label="GitHub" target="_blank" rel="noopener"><svg fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+                        <a href="mailto:sshabitha2003@gmail.com" class="pf-social" aria-label="Email sshabitha2003@gmail.com"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg></a>
+                    </div>
+                    <div class="pf-footer__links" style="margin-top:1.1rem">
+                        <a href="mailto:sshabitha2003@gmail.com">sshabitha2003@gmail.com</a>
+                        <a href="../assets/Shabitha_Sureshkumar_Resume.pdf" download>Download resume (PDF)</a>
+                    </div>
+                </div>
+            </div>
+            <div class="pf-footer__bottom">
+                <span>© <span data-pf-year>2025</span> Shabitha. All Rights Reserved.</span>
+                <span>Crafted with 💖 and lots of ☕</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Interactions -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Skill category filter (All shows every category)
+        const categoryBtns = document.querySelectorAll('.skill-category-btn');
+        const skillSections = document.querySelectorAll('.skill-section');
+
+        categoryBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const category = btn.dataset.category;
+                categoryBtns.forEach(b => { b.classList.remove('active'); b.setAttribute('aria-pressed', 'false'); });
+                btn.classList.add('active');
+                btn.setAttribute('aria-pressed', 'true');
+                skillSections.forEach(section => {
+                    section.hidden = !(category === 'all' || section.id === category);
+                });
+            });
+        });
+
+        // Scroll Reveal Animation
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('revealed');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.scroll-reveal').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Add dynamic butterfly animations on scroll
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const butterflies = document.querySelectorAll('.butterfly-float');
+            
+            butterflies.forEach((butterfly, index) => {
+                const speed = 0.5 + (index * 0.1);
+                butterfly.style.transform = `translateY(${scrolled * speed}px)`;
+            });
+        });
+
+    </script>
+    <script src="../js/portfolio.js" defer></script>
+    <script src="../js/theme.js" defer></script>
+    <script src="../js/motion.js" defer></script>
+    <script src="../js/skills-graph.js" defer></script>
+    <script src="../js/skills-applied.js" defer></script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+Tool icons used decoratively on the homepage and the skills page.
+
+images/tools/*.svg (single-colour marks, tinted pink on the homepage stream)
+- figma, html5, css, javascript, react, python, springboot, mysql, github, jira, tensorflow, keras, scikitlearn, opencv, django, pandas, numpy, streamlit, sketch: Simple Icons (https://simpleicons.org), CC0 1.0. Brand marks remain the property of their owners.
+- java: Font Awesome Free brand icon (https://fontawesome.com), CC BY 4.0.
+- photoshop, illustrator, adobe-xd, canva: drawn for this site after each product's public app-icon shape; not official files (homepage only).
+
+images/tools/color/*.svg (full-colour official logos, Skills page)
+- figma, photoshop, illustrator, adobe-xd, canva, sketch, html5, css3, javascript, react, python, java, mysql, djangorest, github, jira, tensorflow, keras, scikitlearn, opencv, pandas, numpy, streamlit: Devicon (https://devicon.dev, github.com/devicons/devicon), MIT licence. Coordinates rounded to 1–2 decimals to keep files small; shapes and colours unchanged.
+- springboot: Simple Icons Spring Boot mark (CC0 1.0) in the official Spring green #6DB33F.
+- librosa-waveform: generic audio-waveform symbol drawn for this site in the portfolio pink. It is NOT an official Librosa logo; it stands in for the tool and is always shown with the full name "Librosa".
+  (librosa.svg is no longer referenced by any page.)
+- Logo plates are pure white in both themes so every brand mark keeps its own colours; pink is used only for plate borders, glow, network lines and interaction states.
+All brand names and logos remain the property of their respective owners and are used only to identify the tools.

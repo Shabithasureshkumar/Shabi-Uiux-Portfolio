@@ -1,0 +1,4 @@
+Space Grotesk — Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)
+Manrope — Copyright 2018 The Manrope Project Authors (https://github.com/sharanda/manrope)
+Both are licensed under the SIL Open Font License, Version 1.1 (https://openfontlicense.org).
+Files are the Latin subset, variable weight (Google Fonts builds), self-hosted so text never waits on a third-party font server.
