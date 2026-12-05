@@ -6,3 +6,6 @@ package-lock.json
 node_modules/
 FINAL-INTEGRATION-QA.md
 FINAL-LOCAL-TEST-REPORT.md
+
+.vercel
+.env*
