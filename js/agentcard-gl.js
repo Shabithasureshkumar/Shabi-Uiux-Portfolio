@@ -355,7 +355,7 @@
         quads.push({ c: [o.x, o.y, o.z], R: Rm, w: o.s.w * o.sc, h: o.s.h * o.sc, uv: o.s.uv, tint: [shade, shade, shade, 1] });
       });
       // headline: tilted like the reference (rises to the right, turned slightly away)
-      var Rh = rot(-0.32, 0.12, 0.2), hq = [], back = rv(Rh, 0, 0, -1), hw = mobile ? 6.6 : 12.5, hh = hw / 2;
+      var Rh = rot(-0.32, 0.12, 0.2), hq = [], back = rv(Rh, 0, 0, -1), hw = Math.min(mobile ? 6.6 : 12.5, 10.2 * W / H * 1.35), hh = hw / 2;
       head.forEach(function (l) {
         var d = l.k * .024 * (hw / 12.5), f = l.k / (l.L - 1), front = l.k === 0;
         var c = front ? [1, 1, 1, 1] : [0.98 - .3 * f, 0.62 - .3 * f, 0.78 - .3 * f, 1];

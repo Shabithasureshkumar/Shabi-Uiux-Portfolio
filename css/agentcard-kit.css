@@ -529,3 +529,6 @@ html[data-theme="dark"] .ct-error { color: #FF9DB8; }
 @keyframes ct-pop { from { opacity: 0; transform: translateY(10px) scale(.96); } }
 @keyframes ct-tick { from { stroke-dashoffset: 16; } to { stroke-dashoffset: 0; } }
 @media (prefers-reduced-motion: reduce) { .ct-success:not(.hidden), .ct-success__tick path { animation: none; } .ct-button--submit:hover:not(:disabled) { transform: none; } }
+
+/* phones held sideways: the hero must fit the screen */
+@media (orientation: landscape) and (max-height: 520px) { .ct-hero { height: calc(100svh - 36px); min-height: 300px; } }

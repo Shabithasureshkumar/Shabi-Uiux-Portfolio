@@ -574,3 +574,4 @@ html[data-theme="dark"] .butterfly-float svg { filter: drop-shadow(0 0 4px rgb(v
 }
 @keyframes pf-char-in { from { opacity: 0; transform: translateY(40px); } }
 @keyframes pf-char-float { to { transform: translateY(-8px); } }
+@media (orientation: landscape) and (max-height: 520px) { .pf-char--hero { width: min(24vw, 46vh); } }
